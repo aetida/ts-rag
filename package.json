@@ -1,0 +1,25 @@
+{
+  "name": "langchain-rag-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RAG",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/index.js",
+    "test": "vitest run tests",
+    "check": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.66",
+    "@langchain/core": "^1.5.5",
+    "@langchain/textsplitters": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  }
+}
